@@ -1,18 +1,17 @@
 {
  "meta": {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T12:42+05:30",
+  "generated_at": "2027-01-01T14:05+05:30",
   "counts": {
-   "jobspy:linkedin": 20,
-   "jobspy:indeed": 116,
-   "jobspy:naukri": 195,
-   "jobspy:google": 0
+   "jobspy:linkedin": 40,
+   "jobspy:indeed": 115,
+   "jobspy:naukri": 162,
+   "jobspy:google": 0,
+   "apify": "already ran today"
   },
-  "errors": [
-   "apify/linkedin-post: RuntimeError: Apify yugenox~linkedin-post-search returned HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}"
-  ],
+  "errors": [],
   "apify_spend_usd": 0.0,
-  "total_after_prefilter": 45,
+  "total_after_prefilter": 46,
   "apify_month_spend_usd": 0.0
  },
  "jobs": [
@@ -32,7 +31,7 @@
    "emails": [],
    "forms": [],
    "description": "",
-   "search_term": "associate software engineer"
+   "search_term": "SDE 1"
   },
   {
    "kind": "listing",
@@ -50,7 +49,7 @@
    "emails": [],
    "forms": [],
    "description": "",
-   "search_term": "associate software engineer"
+   "search_term": "SDE 1"
   },
   {
    "kind": "listing",
@@ -68,7 +67,7 @@
    "emails": [],
    "forms": [],
    "description": "",
-   "search_term": "associate software engineer"
+   "search_term": "SDE 1"
   },
   {
    "kind": "listing",
@@ -86,7 +85,25 @@
    "emails": [],
    "forms": [],
    "description": "",
-   "search_term": "associate software engineer"
+   "search_term": "SDE 1"
+  },
+  {
+   "kind": "listing",
+   "source": "jobspy:linkedin",
+   "site": "linkedin",
+   "title": "Back End Developer",
+   "company": "Duruper",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505724284",
+   "apply_url": null,
+   "experience_text": null,
+   "min_years": null,
+   "job_level": null,
+   "emails": [],
+   "forms": [],
+   "description": "",
+   "search_term": "SDE 1"
   },
   {
    "kind": "listing",
@@ -104,25 +121,43 @@
    "emails": [],
    "forms": [],
    "description": "",
-   "search_term": "associate software engineer"
+   "search_term": "SDE 1"
   },
   {
    "kind": "listing",
    "source": "jobspy:linkedin",
    "site": "linkedin",
-   "title": "SDE-1, Partner Engineering",
-   "company": "Zinier",
+   "title": "Consultant Software Engineer",
+   "company": "Societe Generale Global Solution Centre",
    "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4496696922",
+   "posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507503365",
    "apply_url": null,
    "experience_text": null,
-   "min_years": 2.0,
-   "job_level": "mid-senior level",
+   "min_years": null,
+   "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**About Zinier**\n80% of the workers across the globe are Deskless. These are the people who keep our lights on and gas flowing, build roads and bridges, run our manufacturing factories, ensure that we get healthcare service, and provide us with reliable phone and internet connectivity. As entrepreneurs, have we considered solving their problems and making them more productive?\n  \n  \nZinier is a company on a mission to empower frontline workers - and the people supporting them - to achieve greater things for themselves and the world around them. With the majority of workers worldwide being deskless, Zinier recognizes the need for Technology Equity to improve the lives and productivity of these workers who keep the world up and running.\n  \n  \nWe have global team headquartered in Silicon Valley, with a hybrid workforce across the United States, Canada, Europe, Latin America, Singapore, and Bangalore, India, with leading investors that include Accel, ICONIQ Capital, Founders Fund, Newfund Capital, NGP Capital, Tiger Global Management, and Qualcomm Ventures LLC.\n  \n  \nWhat we're looking for\n  \n  \nWe are looking for a SDE to join our rapidly expanding Engineering team.\n  \n  \n**Responsibilities**\n\n* Application Development – Design, develop, configure, and enhance business applications using the Zinier Low/No-Code Platform.\n* Module Development – Build new modules, workflows, business rules, UI components, and application capabilities based on product requirements.\n* Application Enhancement – Analyze existing modules and continuously improve functionality, usability, reliability, and performance.\n* Integration Development – Build and maintain integrations with REST APIs, third-party applications, enterprise systems, and other services.\n* End-to-End Development – Work across frontend, backend, APIs, integrations, and platform components to deliver complete solutions.\n* Testing & Quality Assurance – Develop unit, integration, and functional tests and ensure high-quality production releases.\n* Performance & Security – Identify and resolve performance bottlenecks and implement secure application development practices, including protection against XSS, CSRF/XSRF, and other common web vulnerabilities.\n* AI-Native Development – Build and integrate AI/LLM-powered capabilities such as copilots, intelligent automation, recommendations, and AI-assisted workflows.\n* Production Support – Diagnose and resolve application, integration, and production issues efficiently.\n* Collaboration – Work closely with Product Managers, Designers, Architects, QA, and other engineering teams to deliver robust solutions.\n* Version Control & Deployment – Follow engineering best practices using Git, CI/CD pipelines, code reviews, and automated testing.\n* Continuous Improvement – Identify opportunities to improve application architecture, development processes, platform capabilities, and engineering productivity.\n\n**Required Skills**\n\n* 2–4 years of software development experience building scalable web applications.\n* Strong programming fundamentals in JavaScript/TypeScript.\n* Experience with modern frontend frameworks such as React.js or Angular.\n* Good understanding of asynchronous programming, AJAX/fetch, JSON, REST APIs, and web application architecture.\n* Experience with API integrations, authentication, authorization, and API security.\n* Experience with unit testing frameworks such as Jest, Jasmine, or Mocha.\n* Strong debugging and problem-solving skills.\n* Experience with Git and CI/CD practices.\n* Understanding of web performance optimization and cross-browser compatibility.\n* Ability to work effectively in a low-code/no-code application development environment.\n\nAI-Native Development — Must Have\n  \n  \n\n* Hands-on experience building or integrating applications powered by LLMs or AI services.\n* Experience with AI/LLM platforms or APIs such as OpenAI, Azure OpenAI, Vertex AI, Amazon Bedrock, or similar.\n* Experience designing and iterating on prompt flows and AI workflows.\n* Understanding of structured outputs, function/tool calling, RAG, or agentic workflows.\n* Ability to evaluate AI output quality and design mechanisms for monitoring, feedback, and continuous improvement.\n* Understanding of AI application security, data privacy, hallucination mitigation, and access control.\n\nBackend Development — Good to Have\n  \n  \n\n* Experience with Java/JEE, Spring Boot, and RESTful services.\n* Understanding of database design, schemas, and SQL/NoSQL databases.\n* Exposure to microservices architecture.\n* Experience with cloud platforms such as AWS, Azure, or GCP.\n\nWhat would make a candidate successful\n  \n  \n\n* Strong software engineering fundamentals rather than dependence on a particular framework.\n* Ability to translate business requirements into working applications.\n* Comfortable working across UI → business logic → APIs → integrations → data.\n* Strong troubleshooting and analytical skills.\n* Curiosity and willingness to learn new platform capabilities and AI technologies.\n* Ability to balance configuration, low-code development, and custom engineering appropriately.",
-   "search_term": "associate software engineer"
+   "description": "",
+   "search_term": "java spring boot developer"
+  },
+  {
+   "kind": "listing",
+   "source": "jobspy:linkedin",
+   "site": "linkedin",
+   "title": "Java Full Stack Developer with AWS",
+   "company": "CGI",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507819114",
+   "apply_url": null,
+   "experience_text": null,
+   "min_years": null,
+   "job_level": null,
+   "emails": [],
+   "forms": [],
+   "description": "",
+   "search_term": "java spring boot developer"
   },
   {
    "kind": "listing",
@@ -140,25 +175,43 @@
    "emails": [],
    "forms": [],
    "description": "",
-   "search_term": "java developer"
+   "search_term": "java spring boot developer"
   },
   {
    "kind": "listing",
-   "source": "jobspy:indeed",
-   "site": "indeed",
-   "title": "Platform Software Engineer – Factory",
-   "company": "NVIDIA",
-   "location": "KA, India",
+   "source": "jobspy:linkedin",
+   "site": "linkedin",
+   "title": "Full Stack Engineer",
+   "company": "Talentgigs",
+   "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-31",
-   "url": "https://in.indeed.com/viewjob?jk=83f06c3f0fd3a65d",
-   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
+   "url": "https://www.linkedin.com/jobs/view/4506592585",
+   "apply_url": null,
    "experience_text": null,
-   "min_years": 2.0,
+   "min_years": null,
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "NVIDIA’s invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern deep learning — the next era of computing — with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. Today, we are increasingly known as “the AI computing company.” We are looking to grow our company and establish teams with the most thoughtful people in the world.\n\nWe’re looking for a highly motivated, creative Factory System Software and Diagnostics Integration engineer to join the Datacenter Platform Software team. You will play a crucial role in coordinating factory projects, guiding cross-functional teams, and collaborating with stakeholders to ensure the successful delivery of firmware, software and diagnostics that align with business objectives, as well as analyzing, evaluating, and improving factory processes. This role is for NVIDIA's GPU or DPU based products. Join us at the forefront of technological advancement.\n\n**What you’ll be doing:**\n\n* You will Lead Factory Validation projects from Software, Firmware and Diagnostics perspectives, ensuring successful implementation, integration, and standardization across multiple locations.\n* Lead the integration and handover of the Software, Firmware and Diags for all products.\n* Act as a primary consultant, offering strategic direction and leadership to the engineering teams.\n* Engage with ODMs and cross-functional teams to collect and analyze factory requirements, delivering solutions that meet both business and operational needs.\n* Analyze Factory processes, systems, and workflows to identify areas for improvement and optimization.\n* Develop and maintain detailed documentation, including system requirements, processes and standard operating procedures (SOPs). Collaborate across teams to design, configure, and implement changes to factory ensuring seamless integration and minimal disruption.\n* Perform system testing, validation, and fixing to ensure exact functionality and alignment with factory requirements.\n* Monitor, collect, and analyze data to identify and address issues, and propose solutions to enhance system reliability and efficiency. Collaborate with vendors and external partners to evaluate, select, and implement new factory systems or software/firmware upgrades.\n\n**What we need to see:**\n\n* 5+ years of relevant experience.\n* BS, MS, or PhD in EE/CS or related field of education (or equivalent experience).\n* 2-5 years of having worked as an Integration Engineer at Factory settings.\n* Strong knowledge of server manageability, bring up and deployment in data centers. Proven understanding of Firmware, Diagnostics for x86 and ARM servers\n* Experience working with ODM/OEMs to deliver quality servers.\n* Strong and demonstrable skill in python, C/C++, and shell scripting.\n* Experience programming and debugging skills for GPU platforms.\n* You should possess excellent written and oral communication skills, excellent work ethics, a deep sense of teamwork, love to produce quality work and commitment to finish your tasks every single day. You are a self-starter who loves to find creative solutions to complicated problems and hands on with coding.\n\n**Ways to stand out from the crowd:**\n\n* Worked on Factory integration or hardware bring up projects.\n* Hands on with x86 or ARM system architecture.\n\nNVIDIA is considered one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people on the planet working for us. If you're creative and autonomous, we want to hear from you!",
-   "search_term": "software engineer"
+   "description": "",
+   "search_term": "full stack developer"
+  },
+  {
+   "kind": "listing",
+   "source": "jobspy:linkedin",
+   "site": "linkedin",
+   "title": "Full Stack Engineer",
+   "company": "DISH Network Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506540813",
+   "apply_url": null,
+   "experience_text": null,
+   "min_years": null,
+   "job_level": null,
+   "emails": [],
+   "forms": [],
+   "description": "",
+   "search_term": "full stack developer"
   },
   {
    "kind": "listing",
@@ -202,18 +255,18 @@
    "kind": "listing",
    "source": "jobspy:indeed",
    "site": "indeed",
-   "title": "Java Full Stack Developer with AWS",
-   "company": "CGI",
+   "title": "Platform Software Engineer – Factory",
+   "company": "NVIDIA",
    "location": "KA, India",
    "posted": "2026-12-31",
-   "url": "https://in.indeed.com/viewjob?jk=63fb2a5b1d173b41",
-   "apply_url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J0326-2046&BRID=1306263&sbdid=936",
+   "url": "https://in.indeed.com/viewjob?jk=83f06c3f0fd3a65d",
+   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
    "experience_text": null,
-   "min_years": 3.0,
+   "min_years": 2.0,
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Company Profile:  \nFounded in 1976, CGI is among the largest independent IT and business consulting services firms in the world. With 94,000 consultants and professionals across the globe, CGI delivers an end-to-end portfolio of capabilities, from strategic IT and business consulting to systems integration, managed IT and business process services and intellectual property solutions. CGI works with clients through a local relationship model complemented by a global delivery network that helps clients digitally transform their organizations and accelerate results. CGI Fiscal 2024 reported revenue is CA$14.68 billion and CGI shares are listed on the TSX (GIB.A) and the NYSE (GIB). Learn more at cgi.com.  \nJob Title: Java Full Stack Developer with AWS  \nPosition: Senior Software Engineer  \nExperience: 6-9 Years  \nCategory: Software Development/ Engineering  \nShift: General  \nMain location: India, Karnataka, Bangalore, Tamil Nadu, Chennai  \nPosition ID: J0326-2046  \nEmployment Type: Full Time  \nEducation Qualification: Bachelor's degree in Computer Science or related field or higher with minimum 3 years of relevant experience.  \nPosition Description: We are looking for an experienced Java Full Stack Developer with AWS to join our team. The ideal candidate should be passionate about coding and developing scalable and high-performance applications. You will work closely with our front-end developers, designers, and other members of the team to deliver quality solutions that meet the needs of our clients.  \nRole & Responsibilities:  \n6+ years experience  \n\n* Hands-on development using Core Java, Spring/Spring Boot, AWS services, and Microservices architecture.\n* Build and consume RESTful APIs and develop UI components using Angular (or similar frontend frameworks).\n* Actively participate in the product development lifecycle, including design, development, testing, deployment, and production support (on a rotation basis).\n* Drive technical discussions, evaluate multiple approaches, and recommend optimal solutions in a collaborative, opinionated engineering environment.\n* Influence and promote high-quality software design, coding best practices, security standards, testability, and defect-prevention strategies.\n* Develop and maintain application features along with automated tests (unit, component, integration, and functional tests).\n* Support and enhance CI/CD pipelines to improve release efficiency and reliability.\n* Collaborate with team members to improve test coverage, release velocity, and production stability.\n* Participate in code and test reviews as part of the Scrum/Agile team.\n* Own features end-to-end from concept and design to deployment working closely with cross-functional teams.\n* Contribute ideas to improve products, continuously learn new technologies, tools, and programming languages, and drive innovation.\n\n  \nMust-Have Skills:  \n\n* Strong experience in Java (8 or above)\n* Hands-on experience with Spring Boot / Spring Framework\n* Good understanding of RESTful APIs\n* Good understanding of Microservices architecture\n* Good hands on experience in Angular\n* Experience with front-end technologies like HTML, CSS, JavaScript\n* Experience with SQL databases (MySQL / PostgreSQL / Oracle)\n* Familiarity with Git for version control.\n\n  \nGood-to-Have Skills:  \n\n* Experience with Spring Security\n* Knowledge of Docker / Kubernetes\n* Experience with CI/CD tools (Jenkins / GitHub Actions)\n* Understanding of NoSQL databases (MongoDB)\n* Knowledge of Unit Testing frameworks (JUnit / Mockito)\n* Experience working in Agile/Scrum environment.\n\nCGI is an equal opportunity employer. In addition, CGI is committed to providing accommodation for people with disabilities in accordance with provincial legislation. Please let us know if you require reasonable accommodation due to a disability during any aspect of the recruitment process and we will work with you to address your needs.  \n  \nLife at CGI:\n  \nIt is rooted in ownership, teamwork, respect and belonging. Here, you’ll reach your full potential because…  \nYou are invited to be an owner from day 1 as we work together to bring our Dream to life. That’s why we call ourselves CGI Partners rather than employees. We benefit from our collective success and actively shape our company’s strategy and direction.  \nYour work creates value. You’ll develop innovative solutions and build relationships with teammates and clients while accessing global capabilities to scale your ideas, embrace new opportunities, and benefit from expansive industry and technology expertise.  \nYou’ll shape your career by joining a company built to grow and last. You’ll be supported by leaders who care about your health and well-being and provide you with opportunities to deepen your skills and broaden your horizons.  \nCome join our team, one of the largest IT and business consulting services firms in the world.\n\n**Your future duties and responsibilities**\n\nMust-Have Skills:  \n. Strong experience in Java (8 or above)  \n. Hands-on experience with Spring Boot / Spring Framework  \n. Good understanding of RESTful APIs  \n. Good understanding of Microservices architecture  \n. Good hands on experience in Angular  \n. Experience with front-end technologies like HTML, CSS, JavaScript  \n. Experience with SQL databases (MySQL / PostgreSQL / Oracle)  \n. Familiarity with Git for version control  \nGood-to-Have Skills:  \n  \n. Experience with Spring Security  \n. Knowledge of Docker / Kubernetes  \n. Experience with CI/CD tools (Jenkins / GitHub Actions)  \n. Understanding of NoSQL databases (MongoDB)  \n. Knowledge of Unit Testing frameworks (JUnit / Mockito)  \n. Experience working in Agile/Scrum environment  \n  \nCGI is an equal opportunity employer. In addition, CGI is committed to providing accommodation for people with disabilities in accordance with provincial legislation. Please let us know if you require reasonable accommodation due to a disability during any aspect of the recruitment process and we",
+   "description": "NVIDIA’s invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern deep learning — the next era of computing — with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. Today, we are increasingly known as “the AI computing company.” We are looking to grow our company and establish teams with the most thoughtful people in the world.\n\nWe’re looking for a highly motivated, creative Factory System Software and Diagnostics Integration engineer to join the Datacenter Platform Software team. You will play a crucial role in coordinating factory projects, guiding cross-functional teams, and collaborating with stakeholders to ensure the successful delivery of firmware, software and diagnostics that align with business objectives, as well as analyzing, evaluating, and improving factory processes. This role is for NVIDIA's GPU or DPU based products. Join us at the forefront of technological advancement.\n\n**What you’ll be doing:**\n\n* You will Lead Factory Validation projects from Software, Firmware and Diagnostics perspectives, ensuring successful implementation, integration, and standardization across multiple locations.\n* Lead the integration and handover of the Software, Firmware and Diags for all products.\n* Act as a primary consultant, offering strategic direction and leadership to the engineering teams.\n* Engage with ODMs and cross-functional teams to collect and analyze factory requirements, delivering solutions that meet both business and operational needs.\n* Analyze Factory processes, systems, and workflows to identify areas for improvement and optimization.\n* Develop and maintain detailed documentation, including system requirements, processes and standard operating procedures (SOPs). Collaborate across teams to design, configure, and implement changes to factory ensuring seamless integration and minimal disruption.\n* Perform system testing, validation, and fixing to ensure exact functionality and alignment with factory requirements.\n* Monitor, collect, and analyze data to identify and address issues, and propose solutions to enhance system reliability and efficiency. Collaborate with vendors and external partners to evaluate, select, and implement new factory systems or software/firmware upgrades.\n\n**What we need to see:**\n\n* 5+ years of relevant experience.\n* BS, MS, or PhD in EE/CS or related field of education (or equivalent experience).\n* 2-5 years of having worked as an Integration Engineer at Factory settings.\n* Strong knowledge of server manageability, bring up and deployment in data centers. Proven understanding of Firmware, Diagnostics for x86 and ARM servers\n* Experience working with ODM/OEMs to deliver quality servers.\n* Strong and demonstrable skill in python, C/C++, and shell scripting.\n* Experience programming and debugging skills for GPU platforms.\n* You should possess excellent written and oral communication skills, excellent work ethics, a deep sense of teamwork, love to produce quality work and commitment to finish your tasks every single day. You are a self-starter who loves to find creative solutions to complicated problems and hands on with coding.\n\n**Ways to stand out from the crowd:**\n\n* Worked on Factory integration or hardware bring up projects.\n* Hands on with x86 or ARM system architecture.\n\nNVIDIA is considered one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people on the planet working for us. If you're creative and autonomous, we want to hear from you!",
    "search_term": "software engineer"
   },
   {
@@ -238,18 +291,18 @@
    "kind": "listing",
    "source": "jobspy:indeed",
    "site": "indeed",
-   "title": "OpenText Developer - Intermediate",
-   "company": "CGI",
+   "title": "Software Development Engineer, RBS Tech",
+   "company": "Amazon.com",
    "location": "KA, India",
    "posted": "2026-12-31",
-   "url": "https://in.indeed.com/viewjob?jk=aa74d22e6513c01e",
-   "apply_url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2537&BRID=1360911&sbdid=936",
+   "url": "https://in.indeed.com/viewjob?jk=611f659bdeebc960",
+   "apply_url": "https://www.amazon.jobs/jobs/10619095/software-development-engineer-rbs-tech?cmpid=DA_INAD200785B",
    "experience_text": null,
    "min_years": null,
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Job Description:  \n  \n. Design and implement end to end Suite.  \n. Develop and maintain Opentext systems.  \n. Collaborate with functional teams to gather requirements and translate them into technical specifications.  \n. Monitor, troubleshoot, and optimize performance and reliability.  \n. Ensure compliance with data security and governance standards.  \n. Document architecture, interface specifications, and support procedures.  \n. Support testing, deployment, and post production activities.\n\n**Your future duties and responsibilities**\n\n**Required qualifications to be successful in this role**\n\n**Together, as owners, let’s turn meaningful insights into action.**  \n  \nLife at CGI is rooted in ownership, teamwork, respect and belonging. Here, you’ll reach your full potential because…  \n  \nYou are invited to be an owner from day 1 as we work together to bring our Dream to life. That’s why we call ourselves CGI Partners rather than employees. We benefit from our collective success and actively shape our company’s strategy and direction.  \n  \nYour work creates value. You’ll develop innovative solutions and build relationships with teammates and clients while accessing global capabilities to scale your ideas, embrace new opportunities, and benefit from expansive industry and technology expertise.  \n  \nYou’ll shape your career by joining a company built to grow and last. You’ll be supported by leaders who care about your health and well-being and provide you with opportunities to deepen your skills and broaden your horizons.\n  \n  \nThat same commitment to fairness extends to how we use technology. To support our recruitment team, AI tools may be used to help assess applications though they never replace human judgement. All hiring decisions remain entirely in the hands of our recruitment professionals.  \n  \nCome join our team—one of the largest IT and business consulting services firms in the world.",
+   "description": "**DESCRIPTION**\n---------------\n\nRetail Business Services (RBS) supports Amazon's worldwide retail growth through selection enrichment, supply-chain defect elimination, and operational process support. Our technology team builds intelligent automation powered by generative AI and machine learning to scale complex tasks that traditionally require human judgment. The result: Amazon's catalog stays complete, correct, and ready to give customers a great shopping experience every time.  \n  \nIn this role you will design and build distributed platforms that orchestrate large language model (LLM) powered agents, process millions of data points daily, and directly influence how Amazon's retail catalog serves customers across dozens of marketplaces. You will collaborate with Applied Scientists and senior engineers to turn research into production systems that perform reliably at Amazon scale. If you enjoy solving hard engineering problems and seeing your code improve the shopping experience for millions of customers worldwide, we'd love to hear from you.  \n  \nOur team is dedicated to supporting new members through one-on-one mentoring, constructive code reviews, and regular technical discussions with senior and principal engineers. We also invest in your growth through online learning platforms and encourage industry certifications. On a team building generative AI systems every day, the learning opportunities keep growing.  \n  \nKey job responsibilities  \n\n* Design and implement scalable, distributed services that power LLM-based automation for Amazon's retail catalog, ensuring high availability and efficient resource usage across dozens of marketplaces.\n* Build and maintain data pipelines that ingest and process millions of catalog data points daily, applying appropriate algorithms and data structures to meet strict latency and accuracy requirements.\n* Collaborate with Applied Scientists and product stakeholders to translate research prototypes into production-ready systems, making thoughtful design trade-offs between speed, flexibility, and long-term maintainability.\n* Contribute to operational excellence by identifying root causes of production issues, driving permanent fixes, and improving monitoring and deployment processes for your team's services.\n* Mentor team members through thorough code reviews, design discussions, and onboarding of new engineers, ensuring shared understanding of system architecture and operational practices.\n\n  \nA day in the life  \nYour morning might start with a design review for a new agent-orchestration service, followed by a deep debugging session on a data pipeline that handles catalog enrichment. After lunch you pair with an Applied Scientist to evaluate how a new model performs in your staging environment, then open a pull request and walk a teammate through your approach during code review. Between planned work, you keep an eye on operational dashboards and contribute to on-call runbooks so the team can respond quickly when something unexpected happens.  \n  \nAbout the team  \nOur team builds a generative AI powered automation platform that is redefining how Retail Business Services delivers at Amazon scale. The platform uses LLMs and agentic AI workflows to automate complex retail processes end to end, orchestrating intelligent agents that reason, act, and deliver outcomes that previously required hundreds of hours of manual effort. We are not simply adding AI as a feature; we are making it the foundation of retail operations. If you want to help shape how automation and generative AI transform one of Amazon's largest businesses, this is the team to join.\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* 3+ years of non-internship professional software development experience\n* 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience\n* Experience programming with at least one software programming language\n* Knowledge of professional software engineering & best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control management, continuous deployments, testing, and operational excellence\n\n**PREFERRED QUALIFICATIONS**\n----------------------------\n\n* 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience\n* Bachelor's degree in computer science or equivalent\n* Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems\n\n  \nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
    "search_term": "software engineer"
   },
   {
@@ -310,6 +363,24 @@
    "kind": "listing",
    "source": "jobspy:indeed",
    "site": "indeed",
+   "title": "Dir Product Software Engineering",
+   "company": "Disney (India) Private Limited",
+   "location": "KA, India",
+   "posted": "2026-12-30",
+   "url": "https://in.indeed.com/viewjob?jk=c5a0f8f1f5c54a1c",
+   "apply_url": "https://join.disneycareers.com/global/en/job/TWNTWDUS10152274EXTERNALENGLOBAL/Dir-Product-Software-Engineering?utm_source=INDEED_FEED&utm_medium=phenom-feeds",
+   "experience_text": null,
+   "min_years": null,
+   "job_level": null,
+   "emails": [],
+   "forms": [],
+   "description": "**Job Requirements**  \n  \n\n**Disney Entertainment and ESPN Product & Technology**\n\nTechnology is at the heart of Disney’s past, present, and future. Disney Entertainment and ESPN Product & Technology is a global organization of engineers, product developers, designers, technologists, data scientists, and more – all working to build and advance the technological backbone for Disney’s media business globally.\n\nThe team marries technology with creativity to build world-class products, enhance storytelling, and drive velocity, innovation, and scalability for our businesses. We are Storytellers and Innovators. Creators and Builders. Entertainers and Engineers. We work with every part of The Walt Disney Company’s media portfolio to advance the technological foundation and consumer media touch points serving millions of people around the world.\n\n**Here are a few reasons why we think you’d love working here:**\n\n* **Building the future of Disney’s media:** Our Technologists are designing and building the products and platforms that will power our media, advertising, and distribution businesses for years to come.\n* **Reach, Scale & Impact:** More than ever, Disney’s technology and products serve as a signature doorway for fans' connections with the company’s brands and stories. Disney+. Hulu. ESPN. ABC. ABC News…and many more. These products and brands – and the unmatched stories, storytellers, and events they carry – matter to millions of people globally.\n* **Innovation:** We develop and implement groundbreaking products and techniques that shape industry norms, and solve complex and distinctive technical problems.\n\n**About The Organization**\n\nProduct Engineering is a unified team responsible for the engineering of Disney Entertainment & ESPN digital and streaming products and platforms. This includes product engineering, media engineering, quality assurance, engineering behind personalization, commerce, lifecycle, and identity.\n\nWork within one of Disney’s service engineering teams, supporting a variety of backend services that directly support the Disney streaming platform and the wider business as part of the Growth: Commerce and Identity group. Identity delivers Consumer Identity and Access Management (CIAM) capabilities across The Walt Disney Company (TWDC) including but not limited to: D+, Hulu, ESPN+, and Parks. Identity teams build and run high-traffic and globally replicated systems which form an integral and visible part of every consumer’s journey at Disney properties. Our Commerce solutions span retail, wholesale and third-party channels and you will collaborate closely with your peers to deliver a world-class solution that processes millions of transactions every day. If you are someone who has a passion for building, reinventing and innovating, then this is the role for you.\n\n**Job Summary:**\n\nDescribe what the person will do in the role - how he/she will impact the organization.\n\nAs **Director of Software Engineering** within **DEEP&T**, you will touch the lives of Disney fans around the world by working on innovative digital products and platforms from Disney, ESPN, National Geographic, ABC, Marvel, Star Wars, and more. You will serve as a senior leader on the **Growth: Commerce and Identity Engineering** team, whose primary goal is to continually improve the quality of Disney’s digital products while decreasing time-to-market and enabling innovation. This role makes you a stakeholder in every digital property developed and released by the **DE&E Technology** group, as well as the platforms and enterprise applications that power them.\n\nAs an experienced software engineering leader with a passion for leading teams that drive quality and productivity into world-class applications and services, you will lead a talented and driven group of software engineers and managers dedicated to building test automation platforms, tools, reports, and services. These enable product delivery teams to ensure that all Disney products achieve the quality and reliability expected by our guests. You will also lead a team of quality-focused engineers and managers who are embedded with product delivery teams to plan and execute automation activities, serve as automation experts, and implement toolsets as subject matter experts.\n\n**Responsibilities and Duties of the Role:**\n\nSummarize job responsibilities, core deliverables and major duties. What is required for the position to exist?\n\n-Focus on major areas of work, typically 20% or more of role\n\n**% of Time**\n\n* Work with a distributed team of engineers across multiple organizations building software collaboratively.\n* Identify patterns that can help the teams scale, create proposals, and drive adoption of those patterns\n* Challenge current architectural choices while collaborating to solve problems in innovative ways\n* Drive best engineering practices to write well-constructed and easy-to-maintain code, defensive and robust tests.\n* Lead through metrics - understand application performance and costs and push for better results.\n* Work with Product Management to help translate business requirements into Technical solutions - drive the delivery of key projects across the various cross functional teams\n* Lead architecture group to inspire change across the organization as well as partner organizations\n* Represent Disney streaming in various internal and external conferences, blogs, mentor Senior engineers.\n\n**Required Education, Experience/Skills/Training:**\n\nMinimum and Preferred. Inclusive of Licenses/Certs (include functional experience as well as behavioral attributes and/or leadership capabilities)\n\n  \n  \n**Disclaimer**  \n\nThis position is with Disney (India) Private Limited, which is part of a business we call Disney Entertainment and ESPN Product & Technology.\n\nTo learn more about Disney's guidelines on the use of AI for candidates, click here.\n\nHaving technical issues? View the FAQs for help.",
+   "search_term": "software engineer"
+  },
+  {
+   "kind": "listing",
+   "source": "jobspy:indeed",
+   "site": "indeed",
    "title": "Associate Systems Engineer",
    "company": "Moody's",
    "location": "KA, India",
@@ -328,24 +399,6 @@
   },
   {
    "kind": "listing",
-   "source": "jobspy:indeed",
-   "site": "indeed",
-   "title": "Software Development Engineer, RBS Tech",
-   "company": "Amazon.com",
-   "location": "KA, India",
-   "posted": "2026-12-31",
-   "url": "https://in.indeed.com/viewjob?jk=611f659bdeebc960",
-   "apply_url": "https://www.amazon.jobs/jobs/10619095/software-development-engineer-rbs-tech?cmpid=DA_INAD200785B",
-   "experience_text": null,
-   "min_years": null,
-   "job_level": null,
-   "emails": [],
-   "forms": [],
-   "description": "**DESCRIPTION**\n---------------\n\nRetail Business Services (RBS) supports Amazon's worldwide retail growth through selection enrichment, supply-chain defect elimination, and operational process support. Our technology team builds intelligent automation powered by generative AI and machine learning to scale complex tasks that traditionally require human judgment. The result: Amazon's catalog stays complete, correct, and ready to give customers a great shopping experience every time.  \n  \nIn this role you will design and build distributed platforms that orchestrate large language model (LLM) powered agents, process millions of data points daily, and directly influence how Amazon's retail catalog serves customers across dozens of marketplaces. You will collaborate with Applied Scientists and senior engineers to turn research into production systems that perform reliably at Amazon scale. If you enjoy solving hard engineering problems and seeing your code improve the shopping experience for millions of customers worldwide, we'd love to hear from you.  \n  \nOur team is dedicated to supporting new members through one-on-one mentoring, constructive code reviews, and regular technical discussions with senior and principal engineers. We also invest in your growth through online learning platforms and encourage industry certifications. On a team building generative AI systems every day, the learning opportunities keep growing.  \n  \nKey job responsibilities  \n\n* Design and implement scalable, distributed services that power LLM-based automation for Amazon's retail catalog, ensuring high availability and efficient resource usage across dozens of marketplaces.\n* Build and maintain data pipelines that ingest and process millions of catalog data points daily, applying appropriate algorithms and data structures to meet strict latency and accuracy requirements.\n* Collaborate with Applied Scientists and product stakeholders to translate research prototypes into production-ready systems, making thoughtful design trade-offs between speed, flexibility, and long-term maintainability.\n* Contribute to operational excellence by identifying root causes of production issues, driving permanent fixes, and improving monitoring and deployment processes for your team's services.\n* Mentor team members through thorough code reviews, design discussions, and onboarding of new engineers, ensuring shared understanding of system architecture and operational practices.\n\n  \nA day in the life  \nYour morning might start with a design review for a new agent-orchestration service, followed by a deep debugging session on a data pipeline that handles catalog enrichment. After lunch you pair with an Applied Scientist to evaluate how a new model performs in your staging environment, then open a pull request and walk a teammate through your approach during code review. Between planned work, you keep an eye on operational dashboards and contribute to on-call runbooks so the team can respond quickly when something unexpected happens.  \n  \nAbout the team  \nOur team builds a generative AI powered automation platform that is redefining how Retail Business Services delivers at Amazon scale. The platform uses LLMs and agentic AI workflows to automate complex retail processes end to end, orchestrating intelligent agents that reason, act, and deliver outcomes that previously required hundreds of hours of manual effort. We are not simply adding AI as a feature; we are making it the foundation of retail operations. If you want to help shape how automation and generative AI transform one of Amazon's largest businesses, this is the team to join.\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* 3+ years of non-internship professional software development experience\n* 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience\n* Experience programming with at least one software programming language\n* Knowledge of professional software engineering & best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control management, continuous deployments, testing, and operational excellence\n\n**PREFERRED QUALIFICATIONS**\n----------------------------\n\n* 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience\n* Bachelor's degree in computer science or equivalent\n* Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems\n\n  \nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
-   "search_term": "backend developer"
-  },
-  {
-   "kind": "listing",
    "source": "jobspy:naukri",
    "site": "naukri",
    "title": "Software Test Engineer (QA)",
@@ -359,7 +412,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**Responsibilities**\n\n  \n\n**Testing against the specification**\n\n* Read the specification and flag requirements that are ambiguous, missing or untestable.\n* Write test cases covering normal, boundary, negative and error conditions.\n* Maintain a traceability matrix linking each requirement to its test cases, results and defects.\n* Run functional, integration, regression and API tests, and record evidence for each result.\n\n  \n\n**Load and stress testing**\n\n* Build and run load, stress, spike and endurance tests with a tool such as JMeter or k6, in test environments.\n* Measure response time (p95 and p99), throughput, error rate and resource use against agreed targets.\n* Find the breaking point, and check that the system fails safely and recovers without losing data.\n\n  \n\n**Defects and reporting**\n\n* Log defects with steps to reproduce, expected and actual results, the requirement affected, severity and logs.\n* Retest fixes and check that nothing else broke.\n* Write a test summary for each release: requirement coverage, pass and fail counts, open defects and known risks.\n\n  \n\n**Requirements**\n\n**Must have**\n\n* A degree or diploma in computer science, IT, electronics or a related field, or equivalent practical skill.\n* 01 year in software testing. Internships and personal projects count.\n* Understanding of testing basics: test case design, boundary value analysis, equivalence partitioning, severity versus priority, and the defect life cycle.\n* Working knowledge of HTTP, REST APIs and basic SQL.\n* Ability to read and write simple scripts in one language, such as Python, JavaScript or Java.\n* Clear written English, and the patience to check a long specification line by line.\n\n  \n\n**Good to have**\n\n* Hands-on use of Postman, or a load testing tool such as JMeter, k6 or Locust.\n* Exposure to UI automation with Playwright, Selenium or Cypress.\n* Familiarity with Git, Linux commands, and Jira or a similar tracker.\n\n  \n\nYou do not need every good-to-have. We will train you on our tools and product.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -377,7 +430,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Key Responsibilities:  \n  \nDevelopment:  \nDesign, develop, and implement web applications and software solutions using PHP.  \nWrite clean, efficient, and maintainable code following best practices and coding standards.  \nDevelop and integrate APIs and services to enhance functionality.\n\nDatabase Management:  \nDesign and manage databases, including writing complex SQL queries.  \nOptimize database performance and ensure data integrity.  \nImplement database security and backup strategies.\n\nApplication Maintenance:  \nTroubleshoot and debug issues in existing applications and systems.  \nPerform routine maintenance and updates to ensure application stability and performance.  \nImplement and test new features and enhancements based on user requirements.\n\nCollaboration:  \nWork closely with front-end developers, designers, and other team members to deliver cohesive and functional web solutions.  \nParticipate in project planning, code reviews, and team meetings.  \nCommunicate effectively with stakeholders to gather requirements and provide progress updates.\n\nTesting and Quality Assurance:  \nWrite and execute unit tests and integration tests to ensure code quality and reliability.  \nImplement automated testing tools and frameworks where applicable.  \nPerform code reviews and provide feedback to other developers.\n\nDocumentation:  \nMaintain comprehensive documentation for code, processes, and project workflows.  \nDocument technical specifications, design decisions, and changes made to applications.\n\nSecurity:  \nImplement security best practices to protect applications from vulnerabilities and threats.  \nConduct regular security audits and address potential risks.\n\nFull stack PHP Developer with working experience\n\nSkills",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -395,7 +448,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Preparation of technical reports based on site inspection data, measurements, observations and findings.  \nCandidates with an interest in technical documentation, report preparation and data management will be preferred.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -413,7 +466,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**What you will do**\n\n• Own work end-to-end design, build, test, ship, monitor, iterate with production ownership and on-call.\n\n• Write clean, well-tested, maintainable code and clear design docs; apply SOLID and sound API design.\n\n• Treat reliability, latency, cost, and observability as first-class requirements, not afterthoughts.\n\n• Build for a regulated environment: data privacy, access controls, auditability, safe handling of customer data.\n\n• Collaborate across product, data, risk, and platform to turn ambiguous problems into measurable outcomes.\n\n  \n\n**Track A — Software / Platform Engineer**\n\n• Build and operate model-serving, gateway, and orchestration infra (routing, caching, rate-limiting, fallbacks) for LLM/ML workloads.\n\n• Design data and RAG pipelines — ingestion, chunking, embedding jobs, vector/index stores — that stay fresh and consistent.\n\n• Build guardrails, evaluation harnesses, prompt/version management, and observability (tracing, metrics, cost attribution); harden for scale and failure.\n\n• We look for: production backend/distributed systems in a strong language (Go, Java, Python); solid concurrency, APIs, databases, queues, and cloud infra; a reliability mindset. Deep ML theory not required.\n\n  \n\n**Track B — ML / Applied-AI Engineer**\n\n• Improve retrieval and RAG quality — chunking, embeddings, re-ranking, grounding — measured against real metrics.\n\n• Build agent and prompt workflows; systematically evaluate models, prompts, and pipelines with offline and online evals.\n\n• Fine-tune, adapt, or distill models where it clearly beats prompting; partner with the platform track to productionize to the same reliability bar.\n\n• We look for: production-quality Python and service ownership (not just notebooks); hands-on LLMs, embeddings/retrieval, and evaluation, plus one of fine-tuning, RAG, or agent frameworks; rigor with data and experiments. Common bar & nice-to-haves\n\n• Strong CS fundamentals (data structures, algorithms, system design) and a track record of shipping in production.\n\n• Clear communication and a bias for reliability and correctness — especially important in fintech.\n\n  \n\n* Nice to have: fintech / lending / payments or other regulated domains; LLMOps / MLOps tooling, vector DBs, eval frameworks; open-source or AI/ML side projects.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -431,7 +484,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**Job Summary**\n\nWe are looking for a skilled **Embedded Software Engineer** with strong hands-on experience in **Embedded C, Classic AUTOSAR, VCU/ECU software development, and NXP S32K microcontrollers**.\n\nThe ideal candidate should have expertise in automotive embedded software development, ECU/BSW configuration using Vector DaVinci Configurator, peripheral driver development, debugging, and hardware-software integration\n\n.\n\n**Key Roles & Responsibilities**\n\n* Design, develop, integrate, and maintain automotive embedded software using **Embedded C**.\n* Develop and maintain software functionalities for **Vehicle Control Units (VCU) and Electronic Control Units (ECU)**.\n* Work on **Classic AUTOSAR architecture**, including SWC, RTE, BSW, MCAL, and Communication Stack.\n* Perform **ECU/BSW configuration and RTE generation** using Vector DaVinci Configurator.\n* Develop, configure, and integrate software for **NXP S32K microcontrollers (S32K118, S32K144, and S32K312)**.\n* Work with microcontroller peripherals, including **ADC, FlexCAN, WDOG, FLASH, FlexTimer, and CSEC**.\n* Implement and debug automotive communication protocols, including **CAN, UDS, and diagnostic services**.\n* Develop and integrate bootloader functionalities, ECU flashing, EEPROM management, and power management features.\n* Work on **RTOS-based embedded applications**, including task scheduling, multitasking, and interrupt handling.\n* Perform hardware-software integration, schematic analysis, and debugging of microcontroller interfaces.\n* Analyze existing software architecture, implement enhancements, and support migration across different microcontroller platforms.\n* Investigate software defects, perform **Root Cause Analysis (RCA)**, and resolve production issues.\n* Implement software changes and bug fixes based on project requirements.\n* Ensure software development follows **MISRA-C guidelines and ASPICE processes**.\n* Collaborate with hardware, software, testing, and validation teams to ensure successful ECU integration.\n* Deliver high-quality embedded software within defined project timelines.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -449,7 +502,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world Join Apple s Information Systems and Technology (IST) organization. IST is the engine behind everything Apple does for customers and for the people who build for them. It s Apple s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IST makes the impossible feel effortless.\n\nDo you love building solutions to handle global complexity and immense scale Imagine what you could do here.\n\nRetail and Marcom Engineering, an IST team, builds and operates the systems and experiences that connect Apples products with its customers. The team owns the technology behind both Apples online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes.\n\nImagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Now imagine playing an integral part in the quality of the systems our Retail Stores use day in and day out, to enrich our customers lives.\n\nApples Retail Store Applications team has immediate opening for a creative and motivated QA Engineer with excellent problem solving and social skills. We are looking for an organized critical thinker who will play a key role in driving the testing and coordination of QA effort across multiple applications.\n\n### Responsibilities\n\n* Responsible for leading and owning all testing activities for several of our systems. In addition to being the subject matter expert, this roles core focus will be to work closely with cross-functional teams to ensure the business is successful in delivering high quality software to production consistently and expertly\n* This position calls for a self-motivated individual with strong technical prowess, communication skills, and a deep interest in Software Quality.\n* Responsible for the functional testing of first-party applications; customer and employee facing.\n* Responsible for design and implement test plans, test cases, risk analysis, and integration testing across the Retail ecosystem. Need to identify, escalate, and communicate key build quality issues, software defects, environmental issues and work towards resolution in partnership with Development, Operations and Project Management teams.\n* Other responsibilities include end-to-end testing of small and large scale software features across multiple organizations, designing / reviewing tests and coverage plans in alignment with various testing teams, and leading a team of testers to successfully deliver quality product\n\n### Preferred Qualifications\n\n* Strong organizational and verbal/written communication skills.\n* Ability to triage problems, prioritize accordingly, and propose a resolution.\n* Detail oriented, analytical, and creative thinker with passion for quality processes.\n* Experience working in fast paced environments.\n* Retail experience as a nice to have.\n\n### Minimum Qualifications\n\n* Proven experience in full QA life-cycle of major software products\n* 1+ years of hands on experience in Software Test.\n* Deep understanding of QA methodologies and practices.\n* Experience in developing test plans, assessing risk, filing appropriate defects, and providing relevant data for test reporting.\n\n**Location:** Bengaluru, Karnataka, India\n\n**Job Type:** Standard\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -467,7 +520,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "### Job Overview\n\nAssists with the design/development of software solutions requiring general domain knowledge and limited business expertise.\n\nTroubleshoots code issues and continuously evolves IQVIAs platforms to meet user requirements/needs.\n\n### Essential Functions\n\n* Assists with the design/development of software solutions requiring general domain knowledge and limited business experience.\n* Works at all layers of the application stack including front-end user interface and backend development.\n* Troubleshoots code issues and evolves IQVIAs platforms to meet user requirements/needs.\n* Participates in the review of functional specifications and other validation deliverables as assigned.\n* Develops an introductory understanding of industry and IQVIA-specific quality standards.\n* Supports small development projects based on specific instructions and with limited discretion.\n* Typically requires no prior relevant experience.\n\n### Qualifications\n\n* Bachelors Degree Computer Science of Engineering or equivalent in experience Req\n* Experience in object-oriented languages like Java, PHP, Ruby, or Python and the fundamental principles of object-oriented principles.\n* Experience in website development with HTML, CSS and JavaScript. React and NodeJS experience is a bonus.\n* Understanding of relational databases and experience with basic SQL queries desired but not required.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -485,7 +538,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "* Collaborate with cross-functional teams to identify and prioritize project requirements.\n* Develop high-quality digital designs using FIGMA and other relevant tools.\n* Create user-centered design solutions that meet business objectives.\n* Conduct research and analysis to inform design decisions.\n* Stay up-to-date with industry trends and emerging technologies.\n* Participate in code reviews and contribute to improving overall code quality.\n\n### Job Requirements\n\n* Strong understanding of UX design principles and human-computer interaction.\n* Proficiency in Figma, Design Libraries, and other relevant tools.\n* Excellent communication and collaboration skills.\n* Ability to work in an agile environment and adapt to changing priorities.\n* Strong problem-solving skills and attention to detail.\n* Experience with version control systems such as Git.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -503,7 +556,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "### Job Summary\n\nDo you want to help build some of the largest and most consequential enterprise and customer technology systems in the world Join Apple s Information Systems and Technology (IST) organization. IST is the engine behind everything Apple does for customers and for the people who build for them. It s Apple s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IST makes the impossible feel effortless.\n\nDo you love building solutions to handle global complexity and immense scale Imagine what you could do here.\n\nAI Data Platforms (AiDP) is ISTs engine for AI-powered innovation. The team brings together data, application development, and machine learning - including generative AI - along with data services and customer success functions, to help IST build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.\n\n### Responsibilities\n\n* Understand a business challenge.\n* Collaborate with business and other cross-functional teams.\n* Design a statistical or deep learning solution to find the needed answer to it.\n* Develop it by yourself or guide another person to do it.\n* Deliver the outcome into production.\n* Keep a good governance of your work.\n* There are massive opportunities for you to deliver impactful influences to Apple.\n\n### Preferred Qualifications\n\n* Full-stack application development experience - able to design and ship end-to-end data/AI products spanning backend APIs, data services, and front-end/UI layers\n* Ability to translate ambiguous business problems into scalable technical designs, and take solutions from prototype to production with attention to governance, reliability, and observability\n* Strong collaboration and communication skills to work across cross-functional business and engineering teams, technical and non-technical alike\n* Experience building multi-agent systems/agentic workflows that autonomously coordinate retrieval, reasoning, and action steps across a data pipeline\n* Experience with cloud data platforms and cloud-native architectures (AWS, GCP, or Azure - AWS preferred), along with ML frameworks such as PyTorch or TensorFlow for model training and serving\n* Experience with modern front-end/full-stack frameworks (e.g., React, Streamlit, FastAPI) for rapidly building internal data/AI-powered applications and dashboards\n* Track record of brainstorming and shipping POCs using AI/ML/GenAI services to solve new or existing enterprise problems, with the ability to manage partner communications and ambiguity in a fast-changing, matrixed environment\n* Prior experience in enterprise domains such as Retail, Finance, Sales, Marketing, or Operations analytics is a plus\n\n### Minimum Qualifications\n\n* Bachelors degree or equivalent experience, with 1+ years in software and applied AI/ML engineering\n* Programming proficiency in Python or Java\n* Experience building GenAI-powered applications, including RAG pipelines, embeddings, vector databases, and semantic search integrated with structured/unstructured enterprise data\n* Practical experience building AI agents or agentic workflows (planning, memory, tool use, execution loops) using frameworks such as LangChain, LlamaIndex, or similar.\n\n### Locations\n\n* Bengaluru\n* Hyderabad\n\n### Job Type\n\nStandard\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -521,7 +574,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "### Job Summary\n\nApples Information Systems and Technology group (IST) is seeking Software Quality Engineers who will work closely with other Software Engineers, Project Product Managers, Product Designers, and other internal external partners.\n\nThere are countless ways you can contribute here, from working on apple.com to software for digital and physical Apple Stores, from software for Apple Care to Apple-wide systems for identity, operations, recruiting, and people management, from software for Apple data centers to Apple-wide data processing and AI/ML systems.\n\nWhen you join IST, you will help design and manage systems, frameworks, and apps that countless Apple customers and employees rely on every day. Together, you will explore all the ways to improve how Apple operates, freeing our employees to do what they do best, and crafting magical experiences for our customers.\n\nLocation: Bengaluru\n\n### Responsibilities\n\n* Apples IST team is looking for a Software Quality Engineer to contribute to design, analysis and certification of our applications. We are looking for someone who is equally passionate about quality and using lightweight processes to consistently achieve it. The role would also involve interacting with multi-functional engineering and product teams to test features, perform root cause analysis, and drive the quality of customers experience.\n\n### Minimum Qualifications\n\n* Bachelors degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience.\n* 1+ years experience in software quality engineering.\n* Strong programming skills in at least one language such as Java, JavaScript/TypeScript, or Python.\n* Experience with modern test automation frameworks such as Playwright/Selenium, Appium.\n* Experience in testing Web, API, iOS/iPadOS native applications.\n* Create test cases/test plans/strategy based on product requirements, user journeys, and technical designs.\n* Execute exploratory, functional, end-to-end, regression, and integration testing as required.\n* Collaborate with developers, product managers, and other QE engineers to ensure quality throughout the software development lifecycle.\n* Good understanding of software testing principles, test design techniques, and automation practices.\n* Experience using GenAI tools for quality engineering tasks.\n\n### Preferred Qualifications\n\n* Investigate test failures and product defects, perform root-cause analysis, and work with developers to resolve issues.\n* Identify repetitive testing activities that can be improved through AI-assisted automation.\n* Experience using GenAI tools such as ClaudeCode, GeminiCLI to improve software testing productivity.\n* Strong communication and collaboration skills, with the ability to work effectively with developers and product teams.\n* Strong problem-solving, debugging, and analytical skills.\n* Demonstrated ability to learn new technologies quickly and apply them to solve quality engineering challenges.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -539,7 +592,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**About NxtWave Institute of Advanced Technologies (NIAT):** NIAT is NxtWaves flagship 4 Years, on-campus program for Computer Science Education. It is designed to offer one of Indias most advanced industry-aligned curricula. Situated in the heart of Hyderabad's Tech landscape, NIATs new-age campus is surrounded by global giants like Google, Microsoft, Apple, Infosys, TCS and many more providing students with unparalleled exposure to the world of technology. At NIAT, world-class software engineers are the mentors who work hand-in-hand with students, ensuring they graduate as industry-ready professionals. With a curriculum that seamlessly integrates real-world tech requirements, NIAT prepares students to thrive in an ever-evolving tech world. NIATs 2024-2028 admissions cycle was a massive success, with all seats filling up rapidly with a long waitlist for admissions, further solidifying NIATs reputation as the premier destination for aspiring tech leaders.Know more about NxtWave: https://www.ccbp.in Know more about NIAT: https://www.niatindia.com/Read more about us in the news - Economic Times | CNBC  | Yourstory | VCCircle **Job Description:** At NxtWave, we believe in delivering practical, industry-relevant training that empowers students to become great developers. Our product developers are passionate about teaching, simplifying complex concepts, and creating inclusive learning environments for students. This is your chance to make a lasting impact on students who have just completed their 12th standard and are eager to excel as developers.**Key Responsibilities**\n\n* Deliver daily in-person classroom training on programming and/or full-stack development.\n* Design, develop, and implement learning activities, materials, and resources that align with industry standards.\n* Provide personalized learning experiences by understanding student needs and delivering tailored support throughout the program.\n* Actively assist and resolve student queries and issues promptly, providing mentorship and guidance.\n* Contribute to curriculum development and improvements based on student feedback and industry trends.\n* Continuously develop and demonstrate a teaching philosophy that inspires student learning.\n* Review student deliverables for accuracy and quality.\n* Handle a class size of 70-100 students, ensuring engagement and effective learning outcomes.\n* Stay current with professional development in both pedagogy and software development practices.\n\n**Requirements:**\n\n* A **Masters degree (M.Tech) in CSE, IT, Data science,AI/ML,Software Engineer, Cyber security** etc will be an added advantage.\n* Having **teaching or training experience** in Computer Science is an added advantage.\n* Passion for teaching and mentoring, with a commitment to student success.\n* Alignment with NxtWaves vision and culture.\n\n**SkillsMust-Have:**\n\n* Professional fluency in English, with excellent communication and presentation skills.\n* Strong proficiency in Python, Java, and JavaScript programming languages. Knowledge of additional programming languages is an added advantage.\n* Strong proficiency in Data Structures and Algorithms.\n* Strong knowledge of object-oriented programming.\n* Proficiency in content development using tools like Google Sheets, Google Slides, etc. (Knowledge of Microsoft 365 stack is a plus).\n* Ability to quickly learn and use technology platforms to interact with students.\n* Empathy, ambition, and the ability to work closely with individuals from diverse backgrounds and cultures.\n\n**Good to Have**\n\n* Familiarity with Git and version control systems.\n* Strong knowledge of the subject matter, industry standards, and best practices in software development.\n* Ability to adapt teaching methods to various learning styles & requirements.\n* Strong problem-solving and solution-seeking mindset.\n* Openness to constructive feedback and continuous improvement.\n* A sense of ownership, initiative, and drive for delivering high-quality teaching outcomes.\n\n**Job Overview:Working days:** 6 days a week**Type of employment:** Internship + Employment **CTC:** Up to 20,000 Rs During Training +5lpa to 8 LPA (After training based on the performance) Experienced candidates will be considered for **direct full-time employment** with the organization.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -555,29 +608,9 @@
    "experience_text": "0-1 Yrs",
    "min_years": 0.0,
    "job_level": null,
-   "emails": [
-    "hr@fallyntech.com"
-   ],
-   "forms": [],
-   "description": "**Role & responsibilities**\n\nLocation : Bengaluru, Chennai, Hyderabad\n\nYour role and responsibilities include developing / enhancing, testing and integrating applications with other services.\n\nTo be successful in this role, you should have good technical knowledge and communication.\n\n**Required Candidate profile**\n\nDevelop and deploy computer applications.  \nExecute code builds to test and production environments.  \nFix bugs in existing code.  \nCollaborate with product, design and marketing teams.\n\n**Eligibility**  \nAny U.G / P.G with Maths as one subject.  \nYear of Passing : 2024/25/26  \nPlease share your resume along with below details to hr@fallyntech.com.\n\nEducation :  \nYear of graduation :  \nPercentage / CGPA :",
-   "search_term": "software engineer"
-  },
-  {
-   "kind": "listing",
-   "source": "jobspy:naukri",
-   "site": "naukri",
-   "title": "PCMM Engineer",
-   "company": "Unique Measurement Service",
-   "location": "Hosur, Coimbatore, Bengaluru, India",
-   "posted": "2026-12-30",
-   "url": "https://www.naukri.com/job-listings-pcmm-engineer-unique-measurement-service-hosur-coimbatore-bengaluru-0-to-1-years-301226014568",
-   "apply_url": null,
-   "experience_text": "0-1 Yrs",
-   "min_years": 0.0,
-   "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**Position:** PCMM Engineer  \n**Experience:** 0-1 years  \n**Qualification:** Diploma / B.E. / B.Tech Mechanical Engineering  \n**Location:** Chennai / Hosur / Coimbatore / Bangalore\n\n**Job Responsibilities:**\n\n* Work with FARO Portable CMM equipment for dimensional inspection.\n* Learn and operate FARO 3D measurement systems.\n* Perform component inspection using PolyWorks software.\n* Understand and interpret engineering drawings and GD&T.\n* Conduct 3D scanning and dimensional measurements.\n* Prepare inspection reports using PolyWorks.\n* Ensure measurement accuracy and follow quality standards.\n\n**Required Skills:**\n\n* Basic knowledge of Mechanical Engineering.\n* Understanding of engineering drawings and GD&T.\n* Basic knowledge of measuring instruments.\n* Interest in FARO equipment and PolyWorks software.\n* Good analytical and problem-solving skills.\n* Willingness to learn and work at customer locations.\n\n**Preferred Candidates:** Freshers interested in Metrology, 3D Scanning and Quality Inspection.\n\n  \n\nContact Number: 9600743991, 9043957311, 7358336711",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -595,7 +628,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "We are looking for a technical support engineer who can provide enterprise-level support to customers. You should have the ability to research, diagnose, troubleshoot, and resolve the issues to the clients satisfaction.\n\n**Your responsibilities:**\n\n- Install, configure, monitor & maintain computer applications & networks\n\n- Configure operating systems.\n\n- Prioritize and manage the workflow along with resolving issues related to the network\n\n- Diagnose, troubleshoot, and resolve issues by questioning customers about the issues they are facing in a detailed fashion\n\n- Design computer systems to meet requirements of the organization or clients.\n\n- Possess the ability to learn and work on changing and emerging technologies.\n\n- First point of contact for clients for issues concerning their computer systems and equipment.\n\n- Keep track of user s system issues until they are resolved by adhering to the agreed timelines.\n\n- Resolve complex problems, interact with clients through phone, emails or chats and provide unambiguously written instructions or technical manuals.\n\n- Follow standard procedures of their organizations to resolve issues by escalating them to the relevant internal departments.\n\n- Provide accurate feedback to customers promptly.\n\nEnsure proper logging of all issues.\n\n- Follow up with clients to make sure their computer systems are functioning properly after troubleshooting.\n\n- Document technical knowledge in the knowledge database.\n\n- Train people on how to use different types of systems.\n\n- Monitor daily performance of technical systems.\n\n- Help organizations deploy new software or hardware systems.\n\n**Skill sets/Experience we require:**\n\n- Proven work experience as a Technical Support Engineer, Desktop Support Engineer, IT Help Desk Technician or similar role\n\n- Hands-on experience with Windows/Linux/Mac OS environments\n\n- Good understanding of computer systems, mobile devices and other tech products\n\n- Ability to diagnose and troubleshoot basic technical issues\n\n- Familiarity with remote desktop applications and help desk software (eg. Zendesk)\n\n- Excellent problem-solving and communication skills\n\n- Ability to provide step-by-step technical help, both written and verbal\n\n- BS degree in Information Technology, Computer Science or relevant field\n\n**Pedigree:**\n\n- Bachelors/Masters in Computer Science, Software Engineering, Information Technology or any other related discipline\n\n- Additional certification in Microsoft, Linux, Cisco or similar technologies is a plus\n\n  \n   \n\nDisclaimer : ?This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.?",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -613,7 +646,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Builds the chat interface users use to request and track access.\n\n**Must\\-have**\n\n*** React and TypeScript, with experience building chat or conversational UIs\n* Streaming responses, structured forms, inline validation\n* Microsoft Teams Adaptive Cards\n* REST and WebSocket integration\n* Entra ID SSO (MSAL)\n* Accessibility and responsive design  \n\n  Requirements\n\n  **Nice\\-to\\-have:   \n\n  Teams app or Bot Framework development, Tailwind or a component library, Power Automate   \n     \n  ,  \n    \n  Disclaimer : ?This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.?****",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -631,7 +664,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Graduate\n\n**: ACE can help you write this job description (go/ACE)**   \n\n* Independently design components, develop code and test case scenarios by applying relevant software craftsmanship principles and meet the acceptance criteria.\n* Complete the assigned learning path. Take part in team ceremonies be it agile practices or chapter meetings.\n* Deliver on all aspects of Software Development Lifecyle (SDLC) in-line with Agile and IT craftsmanship principles.\n* Deliver high-quality clean code and design that can be re-used. Actively, work with other development teams to define and implement APIs and rules for data access.\n* Ensure customers, stakeholders and partners are rightly communicated on time.\n* Assess production improvement areas such as recurrent issues.\n* Perform daily checks and maintain required standards and production processes.\n* Provide suggestions for automating the repetitive and regular production activities.\n* Perform bug-free release validations and produce metrices, tests and defect reports.\n* Assist in developing guidelines and ensuring that team practices them.\n* Ability to perform level 2/level 3 production support Increase coverage of data models, data dictionary, data pipeline standards, storage of source, process and consumer metadata (#reuse and #extend).\n\n**Profile Required: ACE can help you write this job description (go/ACE)**   \n\n* Strong expertise in  **C#, .NET Framework, and .NET 8**  with hands-on experience in developing enterprise-grade applications.\n* Proven experience in  **WPF application development**  , including  **DevExpress WPF**  components and  **MVVM architecture**  .\n* Solid understanding of  **microservices architecture**  ,  **REST APIs**  , and  **gRPC**  service development and integration.\n* Experience with  **messaging and event-driven systems**  , particularly  **RabbitMQ**  and  **Protocol Buffers (Protobuf)**  .\n* Experience with  **Dapper**  and  **Dapper Extensions**  for efficient data access and database interaction.\n* Proficiency in JSON serialization frameworks, including  **Newtonsoft.Json**  and  **System.Text.Json**  .\n* Experience implementing application logging, monitoring, and health checks using tools such as  **log4net**  ,  **NLog**  , or equivalent frameworks.\n* Strong understanding of unit testing and test automation using frameworks such as  **NUnit**  and  **Moq**  .\n* Experience with build, packaging, and CI/CD processes using  **Jenkins**  ,  **NuGet**  , and related DevOps tools.\n* Proven ability to design and develop scalable desktop and backend solutions with a focus on performance, reliability, and maintainability.\n* Strong experience in application performance tuning, troubleshooting, and production support.\n* Good understanding of software engineering best practices, including code reviews, design patterns, testing strategies, and version control.\n* Excellent analytical, problem-solving, communication, and collaboration skills.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -649,7 +682,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "* 1-3 years of hands-on experience as an Oracle Apps DBA.\n* Experience in supporting Oracle E-Business Suite (EBS) environments.\n* Knowledge of Oracle database administration and application-tier support.\n* Experience in environment management, monitoring, and troubleshooting.\n* Hands-on experience in patching and routine maintenance of Oracle EBS systems.\n\n* Oracle E-Business Suite Administration Install, configure, and maintain Oracle EBS R12.2 across Dev, Test environments.\n* Perform EBS cloning for environment refreshes (Application + Database tier).\n* Support Oracle EBS, database, WebLogic, and technology-stack patching activities.\n* Monitor database performance and troubleshoot application issues.\n* Manage RMAN backup and recovery activities.\n* Oracle 12c, 19c Database administration.\n* Working knowledge of Oracle EBS architecture and Oracle database architecture.\n* Handle and validate Oracle Database upgrades, including pre-upgrade checks and post-upgrade sanity testing.\n* Knowledge of Oracle database architecture, tablespaces, users, schemas, indexes, and database objects.\n* Manage application tier services.\n* Proficient in Linux/Unix commands, file system management, process monitoring, permissions, and basic shell scripting.\n* Coordinate with Oracle Support for critical issue resolution.\n* Collaborate with cross-functional teams to identify business requirements and develop solutions that meet client needs.\n\nWe are looking for an Oracle Apps DBA in managing and supporting Oracle E-Business Suite (EBS R12.2) environments. The role involves database administration, EBS cloning, patching, upgrades, performance monitoring, backup and recovery, and troubleshooting. The ideal candidate should have hands-on experience with Oracle 12c/19c, Linux/Unix, SQL/PLSQL, WebLogic, and application-tier administration, along with knowledge of RMAN, Concurrent Manager, and exposure to Oracle Data Guard.DISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -667,7 +700,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "Support the delivery of environmental and planning approvals for infrastructure, energy and development projects across Australia. Contribute to environmental assessments, regulatory approvals, and technical reporting, while developing capability in approvals pathways and environmental risk management. Working closely with the Australian based teams, this role will support on delivery across a variety of different project types including, Technical Due Diligence, Environmental Impact Assessments, Development Applications and environmental constraints assessments.\n\n**Approvals Support and Technical Delivery**\n\n* Support preparation of approvals documentation including Environmental Impact Statements (EIS) and Environmental Effects Statements (EES),  Review of Environmental Factors (REFs)\n* Assist with EPBC Act referrals and State-based approvals processes\n* Undertake environmental constraints analysis using publicly available data and mapping tools\n* Contribute to environmental assessments and reporting with clear, structured outputs\n\n**Regulatory and Compliance**\n\n* Undertake reviews of Commonwealth and State regulatory requirements\n* Maintain environmental approvals registers and compliance trackers\n* Support environmental audits and due diligence activities\n\n**Project Delivery**\n\n* Contribute to project delivery within agreed scope, programme and quality expectations\n* Identify emerging risks or issues and escalate to senior team members\n* Collaborate with multidisciplinary teams to integrate environmental inputs\n\n**Development and Capability**\n\n* Build understanding of approvals pathways and environmental legislation.\n* Contribute to team knowledge sharing and continuous improvement\n\n* Bachelor/Masters in Environmental Engineering, Sciences, Planning or similar.\n\n**Experience, skills and organisational knowledge**\n\n* 1-4 years experience in geospatial, environmental, or related disciplines (flexible depending on level).\n* Experience in a consulting or project-based environment supporting multidisciplinary work (desirable).\n* Foundational understanding of Australian environmental and planning frameworks.\n* Expertise in Air Noise Modelling using recognized software.Strong written communication and analytical ability\n* Ability to interpret environmental data and constraints\n* Attention to detail and ability to work across multiple tasks\n* Experience or exposure to supporting ecology and environmental approvals projects, ideally within sectors such as mining, energy, transport, or water.\n* Ability to manage competing priorities and deliver high-quality outputs within agreed timeframes and budgets.\n* Experience with Australian or Commonwealth environmental projects.\n\n**Personal Attributes**\n\n* Strong communication skills, with the ability to collaborate effectively within and across multidisciplinary teams.\n* Demonstrates self-awareness and a willingness to learn, adapt, and incorporate feedback.\n* Flexible and adaptable, able to respond to changing project requirements and priorities.\n* Committed to delivering high-quality work, balancing technical accuracy with efficient delivery to timelines and budgets.\n* Professional and reliable, with the ability to build positive working relationships with colleagues and clients.\n\n**BGV:**\n\n* Employment with WSP India is subject to the successful completion of a background verification ( BGV ) check conducted by a third-party agency appointed by WSP India.\n* Candidates are advised to ensure that all information provided during the recruitment process - including documents uploaded - is accurate and complete, both to WSP India and its BGV partner .\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "software engineer"
   },
   {
@@ -685,26 +718,8 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**About the role**   \n\nWere looking for a backend developer to join our early engineering team and drive our product development. If youre someone who thrives on high ownership, can figure stuff out on your own and wants to be part of the zero-to-one journey, this might be for you.\n\n**What youll do**\n\nTl;dr, were at 100k requests per day, youll take us to 10M requests per day.\n\nAs were still early at building a dedicated backend team, responsibilities will have breadth over a lot of cool stuff\n\nLooking out for cool new technologies and implementing them for required internal as well as business use cases\n\nDesigning scalable architectures for backend systems\n\nOptimising performance of applications for full scale production deployments\n\nImplementing business logic and developing APIs and services.\n\nConceptualising and implementing scalable databases across various services\n\nYoull be hiring and mentoring junior developers\n\n**What makes you a good fit**\n\nIf you can write code that works, we should be good but read on (disclaimer: most of what follows is not a hard requirement);\n\nYou have 1-3 years of experience building and scaling backend systems from scratch;\n\nYou've built server-less backend architectures using AWS platforms and resources like Lambda, DynamoDB, Aurora, etc. (Brownie points if youve worked with NodeJS, Redis and PostgreSQL);\n\nYou have managed deployment at scale using CI/CD integrations and implemented error management systems like Sentry;\n\nMost of the above is us trying to sound legit about our stack, so if youve not worked with some of it & are open to learning or have better ideas, its totally cool;\n\nBe ready to jam to this every time we push to prod - ;\n\n**Salary and Location**\n\nLocation: Bangalore\n\nExpected CTC: We pay top of market for the right folks and also offer generous equity (ESOP) to everyone in the team",
+   "description": "",
    "search_term": "SDE 1"
-  },
-  {
-   "kind": "listing",
-   "source": "jobspy:naukri",
-   "site": "naukri",
-   "title": "Backend Developer - AWS Cloud Platform",
-   "company": "Bitespeed",
-   "location": "Bengaluru, India",
-   "posted": "2026-12-31",
-   "url": "https://www.naukri.com/job-listings-backend-developer-aws-cloud-platform-bitespeed-bengaluru-1-to-3-years-311226921344",
-   "apply_url": null,
-   "experience_text": "1-3 Yrs",
-   "min_years": 1.0,
-   "job_level": null,
-   "emails": [],
-   "forms": [],
-   "description": "**About The Role**Were looking for a backend developer to join our early engineering team and drive our product development.  \n  \nIf youre someone who thrives on high ownership, can figure stuff out on your own and wants to be part of the zero-to-one journey, this might be for you.  \n  \n**What Youll Do**\n\n* Looking out for cool new technologies and implementing them for required internal as well as business use cases.\n* Designing scalable architectures for backend systems.\n* Optimising performance of applications for full scale production deployments.\n* Implementing business logic and developing APIs and services.\n* Conceptualising and implementing scalable databases across various services.\n* Youll be hiring and mentoring junior makes you a good fit :\n\nIf you can write code that works, we should be good but read on (disclaimer: most of what follows is not a hard requirement);\n\n* You have 1-3 years of experience building and scaling backend systems from scratch;\n* You've built server-less backend architectures using AWS platforms and resources like Lambda, DynamoDB, Aurora, etc.\n* (Brownie points if youve worked with NodeJS, Redis and PostgreSQL);\n* You have managed deployment at scale using CI/CD integrations and implemented error management systems like Sentry;",
-   "search_term": "backend developer"
   },
   {
    "kind": "listing",
@@ -721,8 +736,8 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "We are looking for a WordPress Developer with strong frontend fundamentals and 1- 2 years of experience in WordPress core, custom theme & plugin development, and modern block-based development. The candidate should have hands-on experience with HTML, CSS, and JavaScript to build responsive, performance-optimized, and scalable WordPress websites.\n\n  \n\n**Key Responsibilities :**\n\n  \n\n**WordPress & Backend Development :**\n\n  \n\n- Develop and maintain custom WordPress themes and plugins\n\n  \n\n- Work deeply with WordPress Core, hooks (actions & filters), and APIs\n\n  \n\n- Create and customize Gutenberg / Block Editor blocks\n\n  \n\n- Implement Custom Post Types (CPTs), taxonomies, and custom fields\n\n  \n\n- Ensure code follows WordPress coding standards and best practices\n\n  \n\n**Frontend Development (HTML, CSS, JS) :**\n\n  \n\n- Convert designs (Figma / XD / PSD) into responsive HTML/CSS layouts\n\n  \n\n- Write clean, semantic HTML5 and scalable CSS (BEM / utility-based preferred)\n\n  \n\n- Implement interactive features using vanilla JavaScript (and jQuery where required)\n\n  \n\n- Optimize frontend assets :\n\n  \n\n1. Minification of CSS & JS\n\n  \n\n2. Conditional loading of scripts & styles\n\n  \n\n3. Reducing render-blocking resources\n\n  \n\n- Ensure cross-browser and cross-device compatibility\n\n  \n\n**Debugging & Troubleshooting :**\n\n  \n\n- Troubleshoot and fix WordPress issues including :\n\n  \n\n1. Plugin & theme conflicts\n\n  \n\n2. PHP errors and warnings\n\n  \n\n3. Frontend layout and JS issues\n\n  \n\n- Debug issues using browser dev tools and WordPress debugging tools\n\n  \n\n**Performance & Optimization :**\n\n  \n\n- Optimize WordPress sites for Core Web Vitals (LCP, CLS, TBT)\n\n  \n\n- Improve page speed by optimizing :\n\n  \n\n1. Script and style enqueueing\n\n  \n\n2. Images and fonts\n\n  \n\n3. Database queries\n\n  \n\n- Ensure SEO-friendly markup and performance-focused frontend structure\n\n  \n\n**Hosting & Server Knowledge :**\n\n  \n\n- Experience with managed and cloud hosting platforms such as :\n\n  \n\n1. AWS\n\n  \n\n2. Cloudways\n\n  \n\n- Basic server and deployment knowledge :\n\n  \n\n1. Using SSH for server access\n\n  \n\n2. File management via FTP/SFTP\n\n  \n\n3. Domain, DNS, and SSL configuration\n\n  \n\n- Handling staging, production, and backups\n\n  \n\n**Required Skills :**\n\n  \n\n**Technical Skills :**\n\n  \n\n- PHP (WordPress-focused development)\n\n  \n\n- WordPress Core, Theme & Plugin Development\n\n  \n\n- Gutenberg / Block Editor / Page builder\n\n  \n\n- HTML5, CSS3, JavaScript (ES6 basics)\n\n  \n\n- MySQL & WordPress database structure\n\n  \n\n- Git (basic version control)\n\n  \n\n- REST API integration\n\n  \n\n**Good to Have (Bonus Skills) :**\n\n  \n\n- WooCommerce customization experience\n\n  \n\n- Experience with modern build tools (Webpack, Vite, npm)\n\n  \n\n- Basic understanding of security best practices\n\n  \n\n- Experience with or custom block alternatives\n\n  \n\n**Soft Skills :**\n\n  \n\n- Strong debugging and analytical mindset\n\n  \n\n- Ability to work independently and take ownership\n\n  \n\n- Good communication and collaboration skills\n\n  \n\n- Willingness to learn and adapt to evolving WordPress ecosystem",
-   "search_term": "backend developer"
+   "description": "",
+   "search_term": "full stack developer"
   },
   {
    "kind": "listing",
@@ -739,26 +754,8 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": ":   \n  \nWe are looking for a Python Developer with 0-1 years of hands-on experience who is passionate about clean code, problem-solving, and building scalable systems. Knowledge of Artificial Intelligence (AI) or Machine Learning (ML) is a plus.  \n  \n**Key Responsibilities :**    \n- Develop, test, and maintain scalable Python applications  \n- Write reusable and efficient code  \n- Integrate user-facing elements with server-side logic  \n- Work closely with frontend developers, data scientists, and product teams  \n- Troubleshoot and debug applications  \n- Participate in code reviews and contribute to team knowledge-sharing  \n  \n**Skills Required :**    \n- Strong proficiency in Python  \n- Experience with web frameworks such as FastAPI , Django or Flask  \n- Good understanding of REST APIs and database systems (SQL/NoSQL)  \n- Familiarity with version control (Git)  \n- Strong debugging and problem-solving skills  \n- Basic knowledge of AI/ML concepts is a plus  \n- Excellent communication and team collaboration skills  \n  \n**Preferred Qualifications :**    \n- Bachelors degree in Computer Science, Engineering, or a related field  \n- Exposure to cloud platforms like AWS or Azure is an advantage  \n- Knowledge of libraries like NumPy, Pandas, or TensorFlow is desirable",
-   "search_term": "backend developer"
-  },
-  {
-   "kind": "listing",
-   "source": "jobspy:naukri",
-   "site": "naukri",
-   "title": "ServiceNow Developers",
-   "company": "Blue Rose Technologies",
-   "location": "Hyderabad, New Delhi, Gurugram, Bengaluru, India",
-   "posted": "2026-12-31",
-   "url": "https://www.naukri.com/job-listings-servicenow-developers-bluerose-technologies-pvt-ltd-hyderabad-new-delhi-gurugram-bengaluru-1-to-6-years-311226505286",
-   "apply_url": "https://www.bluerose-tech.com/careers",
-   "experience_text": "1-6 Yrs",
-   "min_years": 1.0,
-   "job_level": null,
-   "emails": [],
-   "forms": [],
-   "description": "* Design, develop, and implement ServiceNow applications and modules.\n* Collaborate with cross-functional teams to identify business requirements and develop solutions.\n* Develop custom scripts and integrations using ServiceNow's scripting language.\n* Troubleshoot and resolve technical issues related to ServiceNow applications.\n* Participate in code reviews and ensure high-quality code standards.\n* Stay up-to-date with the latest ServiceNow features and best practices.\n\n  \n  \n Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
-   "search_term": "backend developer"
+   "description": "",
+   "search_term": "full stack developer"
   },
   {
    "kind": "listing",
@@ -775,8 +772,8 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "UI/UX Designer | Frontend Developer | Backend Developer\n\n**Company:** RevoMart Private Limited  \n**Job Type:** Full-time, Permanent  \n**Experience:** As per role and skill level  \n**Industry:** IT Services & Software Product Development  \n**Location:** Bengaluru  \n**Salary:** Best in industry, based on skills and experience\n\nAbout RevoMart\n\nRevoMart is a retail technology company building an integrated software ecosystem to modernise retail businesses. Our solutions help grocery stores, fashion stores, footwear stores, furniture stores and other retailers streamline their business operations.\n\nOur technology ecosystem includes POS software, inventory management, multi-store management, retail operations, digital commerce and business management solutions.\n\nWe are expanding our technology team and looking for talented individuals across UI/UX Design, Frontend Development and Backend Development.\n\nOpen Positions\n\nWe are hiring for the following specialisations:\n\n**1. UI/UX Designer**\n\n* Design modern and intuitive interfaces for web applications, POS systems and mobile applications.\n* Create wireframes, user flows, prototypes and high-fidelity designs.\n* Develop reusable design systems and UI components.\n* Design dashboards, reports, forms and complex business application interfaces.\n* Work closely with developers to ensure accurate design implementation.\n* Required tools: Figma and modern UI/UX design tools.\n\n**2. Frontend Developer**\n\n* Develop responsive and interactive web application interfaces.\n* Convert Figma designs into production-ready frontend code.\n* Develop dashboards, admin panels, POS interfaces and management screens.\n* Integrate frontend applications with backend APIs.\n* Build reusable components and maintain clean frontend architecture.\n* Required technologies: HTML, CSS, JavaScript, React.js or Vue.js, TypeScript and Tailwind CSS.\n\n**3. Backend Developer**\n\n* Develop scalable backend applications and REST APIs.\n* Implement business logic for billing, inventory, product management and multi-store operations.\n* Design and optimise database structures and queries.\n* Implement authentication, authorisation and role-based access control.\n* Integrate payment gateways and third-party services.\n* Required technologies: PHP, Laravel or Node.js, NestJS, MySQL or PostgreSQL.\n\nGeneral Requirements\n\n* Strong technical knowledge in the respective specialisation.\n* Good analytical and problem-solving abilities.\n* Ability to work collaboratively with designers and developers.\n* Understanding of modern web application development practices.\n* Commitment to writing clean, maintainable and quality-driven work.\n* Ability to learn new technologies and adapt to evolving project requirements.\n\nAdded Advantage\n\nExperience working on any of the following:\n\n* POS and billing software.\n* SaaS platforms and business management applications.\n* ERP, CRM and inventory management systems.\n* Multi-tenant or multi-store applications.\n* E-commerce and retail technology platforms.\n\nWhy Join RevoMart?\n\n* Opportunity to work on a growing retail technology ecosystem.\n* Work on real-world business applications and software products.\n* Exposure to modern technologies and development practices.\n* Collaborate with a product-focused technology team.\n* Opportunity to grow with the company.\n\n**How to Apply:** Candidates should mention their preferred specialisation (UI/UX Designer, Frontend Developer or Backend Developer) when applying.",
-   "search_term": "backend developer"
+   "description": "",
+   "search_term": "react developer"
   },
   {
    "kind": "listing",
@@ -793,7 +790,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "* Design and develop scalable and efficient AI models using various algorithms and techniques.\n* Collaborate with cross-functional teams to identify business problems and develop AI solutions.\n* Develop and maintain large-scale data pipelines and architectures.\n* Conduct research and stay updated on the latest advancements in AI and machine learning.\n* Work closely with stakeholders to understand requirements and deliver high-quality results.\n* Participate in code reviews and contribute to improving overall code quality.\n\n### Job Requirements\n\n* Strong understanding of computer science fundamentals, including data structures and algorithms.\n* Experience with programming languages such as Python, Java, or C++.\n* Knowledge of deep learning frameworks such as TensorFlow or PyTorch.\n* Familiarity with cloud platforms such as AWS or Google Cloud.\n* Excellent problem-solving skills and attention to detail.\n* Ability to work collaboratively in a team environment and communicate effectively with stakeholders.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "description": "",
    "search_term": "c++ developer"
   },
   {
@@ -811,7 +808,7 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**Role & responsibilities**\n\n  \n\nPython developer with numerical/ computational modelling skills",
+   "description": "",
    "search_term": "python developer"
   },
   {
@@ -829,7 +826,25 @@
    "job_level": null,
    "emails": [],
    "forms": [],
-   "description": "**Job Description Python & AI/ML Developer**\n\n  \n\n**Job Location:** Bangalore  \n**Experience:** Freshers (0–1 Year)  \n**Preferred:** 6 Months of Internship Experience\n\n  \n\n**About Terralogic**\n\nTerralogic is a technology-driven organization focused on delivering innovative digital solutions and services. We work with modern technologies to build scalable, secure, and efficient applications that address evolving business needs.\n\n  \n\n**About the Role**\n\nWe are looking for enthusiastic **Python & AI/ML Developers** to develop AI-powered solutions for network operations, automation, monitoring, and troubleshooting.\n\nThe ideal candidate should have a strong foundation in Python programming, backend development, Artificial Intelligence, and Machine Learning, along with an interest in Generative AI, AI Agents, and networking technologies.\n\nFreshers with relevant academic projects or hands-on internship experience in Python development, AI/ML, or backend development are encouraged to apply. Candidates with approximately 6 months of internship experience will be preferred.\n\n  \n\n**Key Responsibilities**\n\n* Develop Python-based applications, automation scripts, and backend services.\n* Design and develop RESTful APIs using Python frameworks such as FastAPI.\n* Assist in building AI/ML and Generative AI-based applications.\n* Work on AI-powered solutions for network monitoring, anomaly detection, incident classification, and troubleshooting.\n* Assist in developing AI agents and multi-agent workflows using relevant AI frameworks.\n* Build Python-based network automation workflows for device discovery, configuration collection, and validation.\n* Integrate applications with network devices, controllers, and management platforms through APIs.\n* Work on data collection, preprocessing, and analysis of network logs, events, and telemetry.\n* Participate in application testing, debugging, and performance optimization.\n* Collaborate with team members to develop scalable, secure, and reliable applications.\n* Maintain technical documentation and follow development best practices.\n\n  \n\n**Required Skills**\n\n* Bachelor's degree in Computer Science, Information Technology, or a related field.\n* Strong foundation in Python programming and object-oriented concepts.\n* Basic understanding of backend development and RESTful APIs.\n* Knowledge of FastAPI or similar Python frameworks.\n* Fundamental understanding of Machine Learning, Artificial Intelligence, and NLP.\n* Basic knowledge of Generative AI, Large Language Models (LLMs), and Transformers.\n* Understanding of data preprocessing and database concepts.\n* Familiarity with Git and GitHub.\n* Good analytical, logical thinking, and problem-solving skills.\n* Willingness to learn and work with emerging technologies.\n\n  \n\n**Preferred Skills**\n\n* Approximately 6 months of internship experience in Python development, AI/ML, or backend development.\n* Hands-on academic or personal projects involving AI/ML or Generative AI.\n* Familiarity with Retrieval-Augmented Generation (RAG).\n* Exposure to AI Agents and frameworks such as LangGraph or Microsoft Agent Framework.\n* Basic understanding of Model Context Protocol (MCP) and Agent-to-Agent (A2A) communication.\n* Knowledge of microservices architecture and asynchronous programming.\n* Basic understanding of computer networking concepts and network protocols.\n* Familiarity with Cisco pyATS/Genie or network automation.\n* Knowledge of vector databases, embeddings, and cloud-native application development.\n* Certifications such as CCNA, CCNP, or DevNet will be an added advantage.",
+   "description": "",
+   "search_term": "python developer"
+  },
+  {
+   "kind": "listing",
+   "source": "jobspy:naukri",
+   "site": "naukri",
+   "title": "ServiceNow Developers",
+   "company": "Blue Rose Technologies",
+   "location": "Hyderabad, New Delhi, Gurugram, Bengaluru, India",
+   "posted": "2026-12-31",
+   "url": "https://www.naukri.com/job-listings-servicenow-developers-bluerose-technologies-pvt-ltd-hyderabad-new-delhi-gurugram-bengaluru-1-to-6-years-311226505286",
+   "apply_url": "https://www.bluerose-tech.com/careers",
+   "experience_text": "1-6 Yrs",
+   "min_years": 1.0,
+   "job_level": null,
+   "emails": [],
+   "forms": [],
+   "description": "",
    "search_term": "python developer"
   }
  ]
